@@ -62,7 +62,7 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
-
+![Book cover page output](image.png)
 
 ## RESULT:
 The program for designing book front cover page using HTML and CSS is completed successfully.
