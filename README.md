@@ -31,7 +31,35 @@ Insert the images in their appropriate places.
 Publish the website in the LocalHost.
 
 ## PROGRAM:
+```
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Cover Design</title>
+</head>
+
+<body bgcolor="lavender">
+
+    <center>
+
+        <h1><font color="purple">THE SECRET GARDEN</font></h1>
+
+        <h3>A Journey Beyond Imagination</h3>
+
+        <img src="https://picsum.photos/250/250"
+             width="250" height="250"
+             alt="Book Cover Image">
+
+        <h2><font color="purple">Neathra R S</font></h2>
+
+        <h3>Explore the World of Imagination</h3>
+
+    </center>
+
+</body>
+</html>
+```
 
 ## OUTPUT:
 
